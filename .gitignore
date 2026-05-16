@@ -39,3 +39,33 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# user data — never commit photos, drafts, or feed screenshots
+instagram-planner-drafts/
+drafts/
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.heic
+*.HEIC
+*.webp
+*.WEBP
+*.gif
+*.GIF
+*.tif
+*.tiff
+
+# allow Next.js scaffolding assets through the blanket image excludes
+!public/**/*.svg
+!public/**/*.png
+!public/**/*.ico
+!src/**/*.svg
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
